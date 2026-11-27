@@ -1214,6 +1214,13 @@ nav[data-toggle="toc"] {
   z-index: 999;
 }
 
+.medium-zoom-image--opened {
+  width: auto !important;
+  height: auto !important;
+  max-width: calc(100vw - 48px) !important;
+  max-height: calc(100vh - 48px) !important;
+}
+
 #toc-sidebar {
   z-index: 1;
 }
